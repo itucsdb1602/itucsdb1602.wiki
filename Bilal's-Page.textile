@@ -1,2 +1,2 @@
 h3.Milestone 2
-!http://i.hizliresim.com/aXbLog.png:http://hizliresim.com
+!http://i.hizliresim.com/aXbLog.png!:http://hizliresim.com
