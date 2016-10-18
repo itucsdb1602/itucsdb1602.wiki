@@ -1,1 +1,1 @@
-![first page of Ozgun](http://hizliresim.com/ZYP3a3][img]http://i.hizliresim.com/ZYP3a3.jpg)
+![](http://hizliresim.com/ZYP3a3)
