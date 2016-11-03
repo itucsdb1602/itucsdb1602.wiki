@@ -1,0 +1,20 @@
+h3. Milestone 2
+
+!http://i.hizliresim.com/gXJ2oR.png!:http://i.hizliresim.com/
+
+h3. Milestone 4
+
+p. 
+* Searching and deleting tags
+
+!http://i.hizliresim.com/QQrqPg.png!:http://i.hizliresim.com/
+
+p. 
+* Creating tag
+
+!http://i.hizliresim.com/9GJybo.png!:http://i.hizliresim.com/
+
+p. 
+* Updating tag
+
+!http://i.hizliresim.com/5Y5JnD.png!:http://i.hizliresim.com
