@@ -2,7 +2,7 @@ h3. Göktürk's Page
 
 !http://i.hizliresim.com/XdQQl3.png!:http://hizliresim.com
 
-h2. - For now, dummy data has been used to demonstrate this pLikes(Post Likes) relation because there are not created both user and post tables yet! -
+h2. - For now, dummy data has been used to demonstrate this pLikes(Post Likes) relation because there are not created both user and post tables yet! There is no update operation because this table is a relation (user & posts) and it will be completed with creating these tables. -
 
 h2. Like Button Demonstration(PostLikes) on Posts as initialized in Home Page
 
