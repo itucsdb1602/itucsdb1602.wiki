@@ -1,0 +1,68 @@
+h3. Milestone 5
+
+p.  ----   Create/Add Comment under a post.
+
+!http://i.hizliresim.com/ZML0n0.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/6rZ0vW.png!:http://i.hizliresim.com/
+
+p.  ----    ADD Comment under a post.
+
+!http://i.hizliresim.com/AnAp8X.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/m4GmjP.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/yNPX1y.png!:http://i.hizliresim.com/
+
+p.  ----   UPDATE Comment 
+
+!http://i.hizliresim.com/m4GmjP.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/Pn5gJ5.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/l3kV5J.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/5L8B1z.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/2n2b02.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/Pn5moN.png!:http://i.hizliresim.com/
+
+p.  ----   DELETE Comment
+
+!http://i.hizliresim.com/g2kBE0.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/QvR9qg.png!:http://i.hizliresim.com/
+
+!http://i.hizliresim.com/zambX4.png!:http://i.hizliresim.com/
+
+p. ----   SELECT and DISPLAY all Comments under its post
+
+!http://i.hizliresim.com/77o4RP.png!:http://i.hizliresim.com/
+
+
+
+h3. Milestone 4
+
+!http://i.hizliresim.com/XdQQl3.png!:http://hizliresim.com
+
+h2. - For now, dummy data has been used to demonstrate this pLikes(Post Likes) relation because there are not created both user and post tables yet! There is no update operation because this table is a relation (user & posts) and it will be completed with creating these tables. -
+
+h2. Like Button Demonstration(PostLikes) on Posts as initialized in Home Page
+
+!http://i.hizliresim.com/dXyykZ.png!:http://hizliresim.com
+
+h2. Like button demonstration on posts
+
+!http://i.hizliresim.com/WbMMYL.png!:http://hizliresim.com
+
+h2. Before like anything there are no data has been added in relation table and no data is shown.
+!http://i.hizliresim.com/E3aarn.png!:http://hizliresim.com
+!http://i.hizliresim.com/aXOOL5.png!:http://hizliresim.com
+
+h2. After like a post via pushing the button, then the data is added.
+!http://i.hizliresim.com/vZ11p6.png!:http://hizliresim.com
+!http://i.hizliresim.com/A3RRy0.png!:http://hizliresim.com
+
+h2. If again like button is clicked then the like is withdrawn so the data is deleted from table.
+!http://i.hizliresim.com/lEaaOX.png!:http://hizliresim.com
