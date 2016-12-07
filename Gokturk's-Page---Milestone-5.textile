@@ -10,14 +10,16 @@ p.  ----    ADD Comment under a post.
 
 !http://i.hizliresim.com/AnAp8X.png!:http://i.hizliresim.com/
 
-!http://i.hizliresim.com/m4GmjP.png!:http://i.hizliresim.com/
+p.  -- Added Comment Under the Post
 
+!http://i.hizliresim.com/m4GmjP.png!:http://i.hizliresim.com/
 !http://i.hizliresim.com/yNPX1y.png!:http://i.hizliresim.com/
 
 p.  ----   UPDATE Comment 
 
 !http://i.hizliresim.com/m4GmjP.png!:http://i.hizliresim.com/
 
+p.       -- Via Yellow Update Button 
 !http://i.hizliresim.com/Pn5gJ5.png!:http://i.hizliresim.com/
 
 !http://i.hizliresim.com/l3kV5J.png!:http://i.hizliresim.com/
@@ -31,6 +33,8 @@ p.  ----   UPDATE Comment
 p.  ----   DELETE Comment
 
 !http://i.hizliresim.com/g2kBE0.png!:http://i.hizliresim.com/
+
+p.       -- Via Red Delete Button 
 
 !http://i.hizliresim.com/QvR9qg.png!:http://i.hizliresim.com/
 
