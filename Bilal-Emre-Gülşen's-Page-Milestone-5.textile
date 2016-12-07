@@ -9,5 +9,10 @@ h3. Milestone 4
 !http://i.hizliresim.com/2jXVyj.png!:http://hizliresim.com
 
 h3. Milestone 5
+First go this url
+"http://itucsdb1602.mybluemix.net/groups/init" for initialise groups entity.
+Then you can add groups "http://itucsdb1602.mybluemix.net/groups/add".
+For search and update or delete operation use this url ->
+"http://itucsdb1602.mybluemix.net/groups"
 !http://i.hizliresim.com/LZp6mj.png!:http://hizliresim.com
 !http://i.hizliresim.com/X9BQPR.png!:http://hizliresim.com
