@@ -1,3 +1,11 @@
+users can be seen with search button
 ![users can be seen with search button](https://s28.postimg.org/90r8wuxf1/Screen_Shot_2016_12_18_at_11_39_20.png)
+users can be updated in setting sections
 ![users can be updated in setting sections](https://s24.postimg.org/uhroytrit/Screen_Shot_2016_12_18_at_11_46_39.png)
-![users relations table can bee seen in database](https://s29.postimg.org/f1oahrxg7/Screen_Shot_2016_12_18_at_11_44_14.png)
+users table can be seen in database
+![users table can be seen in database](https://s27.postimg.org/hzd14m6qb/Screen_Shot_2016_12_18_at_11_57_05.png)
+users_friend table can be seen in database
+![](https://s23.postimg.org/nrcve9imj/Screen_Shot_2016_12_18_at_11_51_15.png)
+user_friends operation can be seen as
+![](https://s28.postimg.org/pk2bo5bst/Screen_Shot_2016_12_18_at_11_58_12.png)
+
